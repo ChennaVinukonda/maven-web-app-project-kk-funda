@@ -10,7 +10,7 @@
 </head>
 <body>
 <h1 align="center">Welcome to chenna DevOps</h1>
-<h1 align="center">chenna Deevops</h1>
+<h1 align="center">chenna Devops</h1>
 <hr>
 <br>
 	<h1><h3> Server Side IP Address </h3><br>
@@ -34,11 +34,11 @@ out.println("Server Host Name :: "+inetAddress.getHostName());
 		<img src="images/kkfunda.jpg" alt="" width="100">
 	</span>
 	<span style="font-weight: bold;">
-		KK FUNDA, 
-		Martha Halli, Banglore,
-		Bangalore,
-		+91-9676831734,+91-9676831734
-		kkeducationblr@gmail.com
+		chennakesavalu, 
+		goliwdody hyderabad,
+		Hyderabad,
+		+91-8919017679,+91-9603232704
+		chennakesavalu@gmail.com
 		<br>
 		<a href="mailto:kkeducation@gmail.com">Mail to KK FUNDA</a>
 	</span>
