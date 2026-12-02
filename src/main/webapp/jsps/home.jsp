@@ -9,8 +9,8 @@
 </head>
 </head>
 <body>
-<h1 align="center">Welcome to KK DevOps</h1>
-<h1 align="center"> chenna Deevops</h1>
+<h1 align="center">Welcome to chenna DevOps</h1>
+<h1 align="center">chenna Deevops</h1>
 <hr>
 <br>
 	<h1><h3> Server Side IP Address </h3><br>
